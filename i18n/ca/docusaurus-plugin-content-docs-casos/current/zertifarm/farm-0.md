@@ -8,7 +8,7 @@ sidebar_label: Pasturatge Regeneratiu (Beira Baixa i Alentejo)
 Aquesta pàgina presenta els resultats combinats de dos pilots — **Pilot B (Beira Baixa)** i **Pilot D (Alentejo)** — que investigen conjuntament com la gestió de pastures i el pasturatge regeneratiu afecten la salut del sòl, la composició de la llet i la qualitat de la carn en condicions mediterrànies.
 
 <div class="margin-bottom--lg">
-  <a class="button button--primary" href="https://market-git-feat-stage-ocean-enterprise.vercel.app/asset/did:ope:9b134e1c8440c577689c924ff039cb649ed3d96991efc5f49ab6793f7ee3252a" target="_blank">Dataset</a>
+  <a class="button button--primary" href="https://portal.regenag-x.com/asset/did:ope:5a580c8e9e3dae16ae92772361fe1c3a798ce6c7c3460fcc27e14c06b92adfac" target="_blank">Dataset</a>
 </div>
 
 ---

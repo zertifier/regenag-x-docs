@@ -8,7 +8,7 @@ sidebar_label: Pastoreo Regenerativo (Beira Baixa y Alentejo)
 Esta página presenta los resultados combinados de dos granjas piloto — **Piloto B (Beira Baixa)** y **Piloto D (Alentejo)** — que investigan conjuntamente cómo la gestión de pastos y el pastoreo regenerativo afectan la salud del suelo, la composición de la leche y la calidad de la carne en condiciones mediterráneas.
 
 <div class="margin-bottom--lg">
-  <a class="button button--primary" href="https://market-git-feat-stage-ocean-enterprise.vercel.app/asset/did:ope:9b134e1c8440c577689c924ff039cb649ed3d96991efc5f49ab6793f7ee3252a" target="_blank">Dataset</a>
+  <a class="button button--primary" href="https://portal.regenag-x.com/asset/did:ope:5a580c8e9e3dae16ae92772361fe1c3a798ce6c7c3460fcc27e14c06b92adfac" target="_blank">Dataset</a>
 </div>
 
 ---

@@ -127,6 +127,7 @@ const config = {
           { to: 'videos', label: 'Vídeos', position: 'left' },
           { to: 'contacto', label: 'Contacto', position: 'left' },
           { href: 'https://portal.regenag-x.com/', label: 'Portal', position: 'left' },
+          { href: 'https://signerapp.zertifier.com/', label: 'SignerApp', position: 'left' },
           {
             type: 'localeDropdown',
             position: 'right',

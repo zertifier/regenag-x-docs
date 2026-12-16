@@ -30,5 +30,9 @@
   "item.label.Portal": {
     "message": "Portal",
     "description": "Navbar item with label Portal"
+  },
+  "item.label.SignerApp": {
+    "message": "SignerApp",
+    "description": "Navbar item with label SignerApp"
   }
 }

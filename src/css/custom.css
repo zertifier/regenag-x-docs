@@ -158,3 +158,41 @@
   text-decoration-thickness: 2px;
   text-decoration-color: currentColor;
 }
+
+/* Topbar on desktop widths: keep every link on one line (Portal and SignerApp
+   used to wrap their external-link icon onto a second line). Between the
+   mobile menu (996px) and 1399px the full row does not fit, so the links,
+   logo and search box get a little more compact there; without this the logo
+   was squeezed and covered "Documentación". Checked in es, en and ca. */
+.navbar__link {
+  white-space: nowrap;
+}
+
+@media (min-width: 997px) and (max-width: 1399px) {
+  .navbar__brand {
+    flex-shrink: 0;
+    margin-right: 0.5rem;
+  }
+  .navbar__item {
+    padding: 4px 4px;
+  }
+  .navbar__link {
+    font-size: 0.9rem;
+  }
+  .navbar__link svg[class*='iconExternalLink'] {
+    display: none;
+  }
+  .navbar__logo {
+    max-width: 120px;
+  }
+  .navbar__logo img {
+    width: 100%;
+    height: auto;
+  }
+  .navbar__search-input {
+    width: 96px;
+  }
+  [class*='searchHintContainer'] {
+    display: none;
+  }
+}
